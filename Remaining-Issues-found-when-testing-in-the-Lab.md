@@ -12,7 +12,7 @@
 ### Part 2 (1/3)
 * write "get" instead of "use"
 * write "sequences" instead of "strings"
-* change formatting of text saying "...press "Next"..."  -> replace quotes with <em>Next</em>
+* change formatting of text saying "...press "Next"..."  -> remove quotes and make Next italic
 
 ### Final Results (Feedback Round 8)
 * Change wording of second sentence in Feedback about total experiment earnings to be consistent with the first sentence (reports total number of sequences).
